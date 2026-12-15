@@ -376,7 +376,9 @@ const COURSE = {
       /* 2026 textbook HW: Questions from today’s note */
       note:D("1H6nvrX6QQP-0HwU2YBdaR8iwY50RQuYR"),
       ans:"", /* key: D("1EmkQ3ys0CLQKQA2QMjVnmoqw_dAwjH4f") */
-      extras:[["Right Angle Triangle Practice", D("1M7EI-Rk66vTMcYHfHvxg63xrZV4XiiaY"), "skills"],
+      extras:[["Unit 5 Prerequisite Skills", D("1Jc4rCs_YWKhqm4aBw53qV7qzObA29shY"), "skills"],
+              ["Core Concepts: Solving Triangles (answers included)", D("1XfUcbTdcfC83I61tIPvn0Up8n2bdtLM7"), "skills"],
+              ["Right Angle Triangle Practice", D("1M7EI-Rk66vTMcYHfHvxg63xrZV4XiiaY"), "skills"],
               ["Sine & Cosine Law Practice", D("16wxf6U4K5SPPrlmrgbCcpTTVUReSx7Ym"), "skills"],
               ["Mario's Math: Ambiguous Case of the Sine Law (5 min)", "https://www.youtube.com/watch?v=S1oDtGHC2iA", "vid"],
               ["Mario's Math: Law of Sines and Law of Cosines, 4 Examples (9 min)", "https://www.youtube.com/watch?v=T--nPHdS1Vo", "vid"]]},
@@ -384,7 +386,9 @@ const COURSE = {
       /* 2026 textbook HW: §6.1 p. 279 #1, 2, 4, 5bce, 8ab, 9, 10 */
       note:D("1xi4E4BexF52jNsdfQpdPs35FZNH5eHuF"),
       ans:"", /* key: D("1NKlK0BOfU5wqO6p81_AxvH5lYw2482Oj") */
-      extras:[["Describing Vectors Using North, South, East, West (3 min)", "https://www.youtube.com/watch?v=lHVwLiAyCFs", "vid"],
+      extras:[["Core Concepts: Vectors in Cartesian Form (answers included)", D("1l7gBXEYvOsrqTo8-Y8PnIsghGzsDcudC"), "skills"],
+              ["Core Concepts: Direction: Polar Form, Compass Directions and Bearings (answers included)", D("1jX--2-h4_MCqNZHdsL2gM8qhitokx96_"), "skills"],
+              ["Describing Vectors Using North, South, East, West (3 min)", "https://www.youtube.com/watch?v=lHVwLiAyCFs", "vid"],
               ["Mario's Math: How to Find the Direction Angle of a Vector (6 min)", "https://www.youtube.com/watch?v=VfNebK-O6Cw", "vid"],
               ["Khan Academy: Intro to Vectors and Scalars (9 min)", "https://www.youtube.com/watch?v=ihNZlp7iUHE", "vid"],
               ["What Is a Vector?", "https://www.youtube.com/watch?v=ml4NSzCQobk", "vid"],
@@ -393,21 +397,25 @@ const COURSE = {
       /* 2026 textbook HW: §6.2 p. 290 #4, 6, 8, 14 */
       note:D("1m0TcJ68pJBlosV9fzN-1r5RixZOfoJkh"),
       ans:"", /* key: D("1j1V2TUI9fwCcUqZkzm4ed8eCvCUv-ok9") */
-      extras:[["Mario's Math: Adding and Subtracting Vectors (5 min)", "https://www.youtube.com/watch?v=ci29I7a0HI8", "vid"],
+      extras:[["Core Concepts: Adding and Subtracting Vectors (answers included)", D("1OtugOmhISlfhYTIrsp4UQ8ENGlrr7I91"), "skills"],
+              ["Core Concepts: Resultants by Components (answers included)", D("1P3469bIQzoUm1knQRq2B3R2Vb6xptyv1"), "skills"],
+              ["Mario's Math: Adding and Subtracting Vectors (5 min)", "https://www.youtube.com/watch?v=ci29I7a0HI8", "vid"],
               ["MCV4U: Resultant Velocity of a Plane with Wind (9 min)", "https://www.youtube.com/watch?v=BNDnDYE9-ZU", "vid"],
               ["Adding Vectors Made Simple", "https://www.youtube.com/watch?v=Emphi2zDMTo", "vid"]]},
     {d:48, iso:"2027-04-20", topic:"Scalar Multiplication", num:"5.4",
       /* 2026 textbook HW: §6.3 p. 298 #1, 5bc, 12, 20 · Extra: p. 298 #4cde, 7, 16, 21 */
       note:D("1LYLqr2qK655Ed9Offtps_CRlITiZ9SGL"),
       ans:"", /* key: D("1ZjijXyJoEOjIaBSpffF5tq9hr8YjNB4g") */
-      extras:[["Collinear Vectors (2 min)", "https://www.youtube.com/watch?v=LG0IWUiPOao", "vid"],
+      extras:[["Core Concepts: Scalar Multiples, Collinear Vectors and Unit Vectors (answers included)", D("1xcH8xjgC8KKtQvsdsug10Y4qwDxhPufc"), "skills"],
+              ["Collinear Vectors (2 min)", "https://www.youtube.com/watch?v=LG0IWUiPOao", "vid"],
               ["Khan Academy: Unit Vector in the Same Direction (5 min)", "https://www.youtube.com/watch?v=mzQQ9n-eoLs", "vid"],
               ["Khan Academy: Understanding Multiplying Vectors by Scalars (6 min)", "https://www.youtube.com/watch?v=JuTvjQgpUMQ", "vid"]]},
     {d:49, iso:"2027-04-21", topic:"Properties of Vectors: investigation", num:"5.5",
       /* 2026 textbook HW: §6.4 p. 306 #2, 4, 8a */
       note:D("1Sr1i8DYmWCLEJKYcnb4L042EOAtlLr-P"),
       ans:"", /* key: D("1H6Ft3SX-Wha4ayRD6_sKq8WFGkIWsXvs") */
-      extras:[["Commutative Law of Vector Addition (4 min)", "https://www.youtube.com/watch?v=mv6HIW6fSxU", "vid"],
+      extras:[["Core Concepts: Vector Algebra and Magnitudes (answers included)", D("1feWvE1rNsxEQ2U9kBt1GrDbkkko-yjSm"), "skills"],
+              ["Commutative Law of Vector Addition (4 min)", "https://www.youtube.com/watch?v=mv6HIW6fSxU", "vid"],
               ["Distributive Property of Vector Addition (4 min)", "https://www.youtube.com/watch?v=6cJ_bHttrik", "vid"],
               ["MCV4U: Vector Algebra, Solving for Two Vectors (8 min)", "https://www.youtube.com/watch?v=SVi_y7ayC40", "vid"],
               ["Properties of Vectors", "https://www.youtube.com/watch?v=9F1cZUwQg9A", "vid"]]},
@@ -415,14 +423,16 @@ const COURSE = {
       /* 2026 textbook HW: §6.5 p. 316 #2, 6, 9, 14, 19 */
       note:D("177Sz6IJqNUHs-EursdQRwxDdt8uUmxRZ"),
       ans:"", /* key: D("1WKqdADWa6oFCPMUvaxwmohw7dZ83roGq") */
-      extras:[["Desmos 3D", "https://www.desmos.com/3d", "doc"],
+      extras:[["Core Concepts: Points and Vectors in 3-Space (answers included)", D("12ZA8Zd-FkN_UDmuErqxqcu5ylUZRl73t"), "skills"],
+              ["Desmos 3D", "https://www.desmos.com/3d", "doc"],
               ["Mario's Math: Plotting Points in 3 Dimensions (3 min)", "https://www.youtube.com/watch?v=ozUycof2D_U", "vid"],
               ["Professor Dave: Three-Dimensional Coordinates (7 min)", "https://www.youtube.com/watch?v=5sJdfciNM20", "vid"]]},
     {d:51, iso:"2027-04-23", topic:"Operations in Cartesian form", num:"5.7",
       /* 2026 textbook HW: §6.6/6.7 p. 324 #4, 5, 7b, 15 · p. 332 #3, 5b, 8 · Extra: p. 324 #1, 2, 11 · p. 332 #2, 4ac, 14 */
       note:D("130rrSPxQ7lG1m-fJrDwyRjoci7OeTV0m"),
       ans:"", /* key: D("1iF4YVxZrnpkel4OOj3exKtxsepLHetqe") */
-      extras:[["The Standard Unit Vectors i and j (3 min)", "https://www.youtube.com/watch?v=j8jZaMGIEGU", "vid"],
+      extras:[["Core Concepts: Operations in Cartesian Form (answers included)", D("1SCtU30vUrGo3O86kWm1ZP_jY_93QTfao"), "skills"],
+              ["The Standard Unit Vectors i and j (3 min)", "https://www.youtube.com/watch?v=j8jZaMGIEGU", "vid"],
               ["Ms. Havrot: Operations with Vectors in R3 (6.7, 21 min)", "https://www.youtube.com/watch?v=L2vPGVTdaeA", "vid"]]},
     {d:52, iso:"2027-04-26", flag:"pquiz", covers:"5.2–5.7", topic:"", noteLabel:"U5 Practice Quiz",
       note:D("1zSoXhX2rlwRImRHLJigFIM5nzJl36cF9"),
@@ -432,14 +442,17 @@ const COURSE = {
       /* 2026 textbook HW: §6.8 p. 340 #2, 6, 10, 11, 14 · Extra: p. 340 #1, 7b, 13a */
       note:D("1Jabrn0tzrOsqUnhS5oy3IaoC4n_7sZ9L"),
       ans:"", /* key: D("137BcykfwIsMFtMEYfPflSvLzGl03wFHG") */
-      extras:[["MCV4U: Show That 3 Vectors Are Coplanar (4 min)", "https://www.youtube.com/watch?v=0uVtDfuTLk8", "vid"],
+      extras:[["Core Concepts: Linear Combinations (answers included)", D("1N5Xy0feEPfCTHmNxtOJWB0fgxpZ2eaQJ"), "skills"],
+              ["MCV4U: Show That 3 Vectors Are Coplanar (4 min)", "https://www.youtube.com/watch?v=0uVtDfuTLk8", "vid"],
               ["Finding the Right Linear Combinations of Vectors (8 min)", "https://www.youtube.com/watch?v=vVC1eGEWJQs", "vid"],
               ["Linear Combinations, Span & Basis", "https://www.youtube.com/watch?v=k7RM-ot2NWY", "vid"]]},
     {d:54, iso:"2027-04-28", flag:"review", topic:"Unit 5 Review", noteLabel:"Unit 5 Review",
       /* 2026 textbook HW: p. 344 #1, 2a, 4, 10, 17 */
       note:D("1LorOSp_yjQJNLpfVwugU3bwUrfdABaLj"),
       ans:"", /* key: D("18lzoK7x1HIqu_Wjns1Y0oXGM1baVGTYj") */
-      extras:[]},
+      extras:[["Unit 5 Summary", D("1GKo9hq3k4C5qKhT-TE_95LFGWnrJlQon"), "summary"],
+              ["Core Concepts Review", D("1QwzGJB2QuSidgGKBOvdrFFDmehsSn_kv"), "skills"],
+              ["Solutions", D("1ghsU5-h9UahKGthjQ9B1YkUKu4_kI3nP"), "ans"]]},
     {d:55, iso:"2027-04-29", flag:"test", covers:"Unit 5", topic:"",
       extras:[]},
   ]},
