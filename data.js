@@ -525,27 +525,32 @@ const COURSE = {
       /* 2026 textbook HW: §8.1 p. 433 #1, 4, 5a, 10 · Extra: p. 433 #2, 7, 14 */
       note:D("1H-Az9ObAmC37KoU2Xlnt0jg7aIiDXB6u"),
       ans:"", /* key: D("1pp72mAc-piEiJZtRpEYo4fDExTi8OkFU") */
-      extras:[["Vector Equation of a Line in 2D (4 min)", "https://www.youtube.com/watch?v=6LB_5zzCpaE", "vid"],
+      extras:[["Unit 7 Prerequisite Skills", D("17ChSr4rF-9xwpIG_H2c8ASRAi1D5pjYa"), "skills"],
+              ["Core Concepts: Vector and Parametric Equations of a Line (answers included)", D("1UWQVdvJTGpiFf3IraxfdG93CgD8mIr5Z"), "skills"],
+              ["Vector Equation of a Line in 2D (4 min)", "https://www.youtube.com/watch?v=6LB_5zzCpaE", "vid"],
               ["Vector Equation of a Line in 2D (5 min)", "https://www.youtube.com/watch?v=84wYuxpPS3Y", "vid"],
               ["JensenMath: Vector Equation of a Line in 2-space (full lesson, 32 min)", "https://www.youtube.com/watch?v=eRbF7VZJ3PU", "vid"]]},
     {d:67, iso:"2027-05-17", topic:"Cartesian Equation of a Line", num:"7.2",
       /* 2026 textbook HW: §8.2 p. 443 #1, 3c, 8, 14 · Extra: p. 443 #4ad, 5, 6 */
       note:D("1kdtV65VCTMD3oWUOHfIdeyE9qaRVQQYR"),
       ans:"", /* key: D("16QZxJiuzNGnsdUfav65xKjhmO35byquK") */
-      extras:[["Anil Kumar: Cartesian Equation of a Line from a Normal and a Point (2 min)", "https://www.youtube.com/watch?v=i6cIiqV6VRw", "vid"],
+      extras:[["Core Concepts: The Cartesian Equation of a Line (answers included)", D("1lJBsgZoGstJekSkOzFK4MPL3jANyMcaf"), "skills"],
+              ["Anil Kumar: Cartesian Equation of a Line from a Normal and a Point (2 min)", "https://www.youtube.com/watch?v=i6cIiqV6VRw", "vid"],
               ["Anil Kumar: Cartesian Equation of a Line Perpendicular to a Line (2 min)", "https://www.youtube.com/watch?v=ZFkQ76lw4ik", "vid"],
               ["Anil Kumar: Cartesian Equation of a Line through Two Points (3 min)", "https://www.youtube.com/watch?v=HamYOdDIoC4", "vid"]]},
     {d:68, iso:"2027-05-18", topic:"Lines in R³", num:"7.3",
       /* 2026 textbook HW: §8.3 p. 449 #1d, 4, 6, 13 · Extra: p. 449 #1ef, 8 */
       note:D("1pbZo762a4oB7pvyoScG_xsiAgpHDxVyD"),
       ans:"", /* key: D("14iGZ1mG_0uwCssHSRCGInzFJgY9f_NNb") */
-      extras:[["Mathispower4u: Vector, Parametric and Symmetric Equations through Two Points (5 min)", "https://www.youtube.com/watch?v=eaD722OgY7s", "vid"],
+      extras:[["Core Concepts: Lines in 3-Space (answers included)", D("1P92ANpvUixd-E-OgvLVtbOlEMN48rO1S"), "skills"],
+              ["Mathispower4u: Vector, Parametric and Symmetric Equations through Two Points (5 min)", "https://www.youtube.com/watch?v=eaD722OgY7s", "vid"],
               ["Ms. Havrot: Vector, Parametric and Symmetric Equations of Lines in R3 (8.3, 26 min)", "https://www.youtube.com/watch?v=te0rNvGiP6s", "vid"]]},
     {d:69, iso:"2027-05-19", topic:"Vector & Parametric Equations of a Plane", num:"7.4",
       /* 2026 textbook HW: §8.4 p. 459 #3, 5, 7, 15 · Extra: p. 459 #1, 4a, 10 */
       note:D("1MHKUl1rMMMYyyIGzISoKwwOpTolSPoBW"),
       ans:"", /* key: D("1xMFIF9Ex8SkeKOreYJgSasR4-Xd5Rpn6") */
-      extras:[["Lines & Planes Practice Quiz", D("1jtRM6UcIRHVMGv7yEWCou6MEdradTr3d"), "doc"],
+      extras:[["Core Concepts: Vector and Parametric Equations of a Plane (answers included)", D("1atiHZfnSM4pYSaJF6N4kVIKNGF40E316"), "skills"],
+              ["Lines & Planes Practice Quiz", D("1jtRM6UcIRHVMGv7yEWCou6MEdradTr3d"), "doc"],
               ["Vector and Parametric Equations of a Plane (5 min)", "https://www.youtube.com/watch?v=fSypBfWO0N4", "vid"],
               ["Ms. Havrot: Vector Equation of a Plane (8.4, 21 min)", "https://www.youtube.com/watch?v=vX2RXK9I4vU", "vid"],
               /* key: ["Lines & Planes Practice Quiz: Answers", D("1xFkzKmMtQTwcPdApwTUg5tCpmJscgcdD"), "ans"] */]},
@@ -553,14 +558,17 @@ const COURSE = {
       /* 2026 textbook HW: §8.5 p. 468 #1ab, 4a, 7, 14 · Extra: p. 468 #2ab, 8, 9a */
       note:D("11R6TkQ3N2C6sDaVUDIiwQlIiObN-ml28"),
       ans:"", /* key: D("1aSGpxO40G5XUKxEv1AVLEotj70K6TNav") */
-      extras:[["Dr. Trefor Bazett: Equations of Planes from a Point and a Normal (4 min)", "https://www.youtube.com/watch?v=HjJ140TYbXQ", "vid"],
+      extras:[["Core Concepts: The Cartesian Equation of a Plane (answers included)", D("1ZMgPX9yHqUGqEBSf3KUFZJA21yuMlkCD"), "skills"],
+              ["Core Concepts: Changing Forms and Comparing Planes (answers included)", D("1QJDdukYYgy5HaMGRqrIOTp8PpteDz20o"), "skills"],
+              ["Dr. Trefor Bazett: Equations of Planes from a Point and a Normal (4 min)", "https://www.youtube.com/watch?v=HjJ140TYbXQ", "vid"],
               ["The Organic Chemistry Tutor: Equation of a Plane Given Three Points (7 min)", "https://www.youtube.com/watch?v=rL9UXzZYYo4", "vid"],
               ["Ms. Havrot: The Cartesian Equation of a Plane (8.5, 14 min)", "https://www.youtube.com/watch?v=A0t6nxDm0ic", "vid"]]},
     {d:71, iso:"2027-05-21", topic:"Sketching Planes + Desmos 3D", num:"7.6",
       /* 2026 textbook HW: §8.6 p. 476 #1, 2, 3, 6, 7, 8ad, 9 */
       note:D("1NOf65TwjDI6eT1UZpQkHpTS-BDy2bAPw"),
       ans:"", /* key: D("1gVTWkuvSwrlP1y6HBeQsCJ71Bpd87ci0") */
-      extras:[["Desmos 3D", "https://www.desmos.com/3d", "doc"],
+      extras:[["Core Concepts: Sketching Planes (answers included)", D("1My9AbqUALyGkxgRa3A_CpADpvWvLGHjk"), "skills"],
+              ["Desmos 3D", "https://www.desmos.com/3d", "doc"],
               ["Michel van Biezen: How to Draw a Plane in 3-D (3 min)", "https://www.youtube.com/watch?v=NSUukj3akss", "vid"],
               ["Anil Kumar: Find Intercepts and Sketch a Plane, MCV4U (5 min)", "https://www.youtube.com/watch?v=7HpgD54y5EM", "vid"],
               ["Mathispower4u: Graphing a Plane Using Traces (9 min)", "https://www.youtube.com/watch?v=9xlaRFC9bOs", "vid"]]},
@@ -568,27 +576,32 @@ const COURSE = {
       /* 2026 textbook HW: p. 480 #2, 3a, 4, 8, 14d, 15a, 17, 22, 25, 34 */
       note:D("1BLtz-xmlD32aDhkLVUhp3kE4eByfrzC_"),
       ans:"", /* key: D("1eKAY8qg7R1vFG353soYjNmNad8YXZlRr") */
-      extras:[]},
+      extras:[["Unit 7 Part 1 Summary", D("162X53LUlTZXecbe9iZ7jUop1XMnblgFL"), "summary"],
+              ["Core Concepts Review", D("1I_APkM4KzrOnO4UGIUmsUhvTbHDkK1yk"), "skills"],
+              ["Solutions", D("1SaskCkdxRKxq76IIRJPjEXEUUCqL7NHy"), "ans"]]},
     {d:73, iso:"2027-05-26", flag:"test", covers:"Unit 7 Part 1 (7.1–7.6)", topic:"",
       extras:[]},
     {d:74, iso:"2027-05-27", topic:"Intersection of a Line & a Plane", num:"7.7",
       /* 2026 textbook HW: §9.1 p. 496 #2b, 4a, 7a, 10 */
       note:D("1L5wtnDP0L-8XbQ0uCB1MLWi7J6rZtD5r"),
       ans:"", /* key: D("17Uh6kFEJFiN95f_Cm4G1zUhNx0EGOfxu") */
-      extras:[["Krista King: Point Where a Line Meets a Plane (4 min)", "https://www.youtube.com/watch?v=Td9CZGkqrSg", "vid"],
+      extras:[["Core Concepts: Intersection of a Line and a Plane (answers included)", D("1YAc1JBkfcKgPsyk8nVvaNXb2iXoNM7Aw"), "skills"],
+              ["Krista King: Point Where a Line Meets a Plane (4 min)", "https://www.youtube.com/watch?v=Td9CZGkqrSg", "vid"],
               ["Ms. Havrot: Intersection of a Line and a Plane (9.1, 15 min)", "https://www.youtube.com/watch?v=nicsEkfZHTI", "vid"]]},
     {d:75, iso:"2027-05-28", topic:"Intersection of Two Lines", num:"7.8",
       /* 2026 textbook HW: §9.1 p. 496 #8b, 9, 10, 11a, 15, 18; worked #18: D("1x6Qu4_EfIPnPGa-LYZsQBJxomfHaCCec") */
       note:D("18siHFqzh6UG9G6_sUriHTG1OT-c6RWaE"),
       ans:"", /* key: D("1VYbYcM9ja9KgRnKlAEAUDYpJfD4XE5UM") */
-      extras:[["Deciding Whether Two Lines Are Skew (4 min)", "https://www.youtube.com/watch?v=LlRo9hM--go", "vid"],
+      extras:[["Core Concepts: Intersection of Two Lines (answers included)", D("1469riEhRWMui6xpvCyRvgyL_r6jlKKIP"), "skills"],
+              ["Deciding Whether Two Lines Are Skew (4 min)", "https://www.youtube.com/watch?v=LlRo9hM--go", "vid"],
               ["Parallel, Intersecting or Skew Lines (5 min)", "https://www.youtube.com/watch?v=nKVCvY-FW5Q", "vid"],
               ["Ms. Havrot: Intersection of Two Lines in R2 and R3 (9.1 Part 2, 24 min)", "https://www.youtube.com/watch?v=7RE0LpjST6M", "vid"]]},
     {d:76, iso:"2027-05-31", topic:"Systems of Equations (+ matrix notation)", num:"7.9",
       /* 2026 textbook HW: §9.2 p. 507 #1, 2, 5b, 9, 12f, 14 */
       note:D("1NJ4H1tErFzQPHwVeWv4CkOOJYdkr49FO"),
       ans:"", /* key: D("1XNUrMLefq57BuvYLZ8-0psz0492czLEa") */
-      extras:[["Systems of Equations Challenge (optional)", D("1ZzJQKAh8vA5EyZfCWD70sXU3cLXGznjg"), "doc"],
+      extras:[["Core Concepts: Solving Systems by Elimination (answers included)", D("1781vucEQyVjZZkQ7afvFML5wJ2ORFibI"), "skills"],
+              ["Systems of Equations Challenge (optional)", D("1ZzJQKAh8vA5EyZfCWD70sXU3cLXGznjg"), "doc"],
               ["Mario's Math: Elimination with 3 Equations and 3 Variables (4 min)", "https://www.youtube.com/watch?v=MRN9ebjBfaU", "vid"],
               ["Augmented Matrix with Infinitely Many Solutions (5 min)", "https://www.youtube.com/watch?v=FSNIU0svV74", "vid"],
               ["Ms. Havrot: Systems of Equations with Matrices (9.2, 24 min)", "https://www.youtube.com/watch?v=qGx1ZFPJeoQ", "vid"]]},
@@ -596,7 +609,8 @@ const COURSE = {
       /* 2026 textbook HW: §9.3 p. 516 #1, 2, 6c */
       note:D("1b6cL89eVkXPZA-2wjx4q4Wupx64_WlNS"),
       ans:"", /* key: D("1n0YndJb59xqK8nYqOTsMeb5CGbEpaIzk") */
-      extras:[["Line of Intersection of Two Planes (7 min)", "https://www.youtube.com/watch?v=o7CfCDkRwfY", "vid"],
+      extras:[["Core Concepts: Intersection of Two Planes (answers included)", D("1Z6FH5vED4waOvhO2ArGy2FuhDEAR4Oyj"), "skills"],
+              ["Line of Intersection of Two Planes (7 min)", "https://www.youtube.com/watch?v=o7CfCDkRwfY", "vid"],
               ["Line of Intersection Using the Cross Product (8 min)", "https://www.youtube.com/watch?v=q2FO675dmyM", "vid"],
               ["JensenMath: Intersection of Two Planes (full lesson part 1, 18 min)", "https://www.youtube.com/watch?v=hiNLzejshU4", "vid"]]},
     {d:78, iso:"2027-06-02", flag:"pquiz", covers:"7.7–7.10", topic:"", noteLabel:"Intersections Practice Quiz",
@@ -607,35 +621,42 @@ const COURSE = {
       /* 2026 textbook HW: §9.4 p. 530 #5, 8a, 12ad, 15 */
       note:D("13tDGtxc96VLJ8ccs2-Vj2BhVxCrYCnCD"),
       ans:"", /* key: D("12HNUZYSVPSt9hjhaOMgXPnwdTuOA_cU-") */
-      extras:[["Desmos 3D", "https://www.desmos.com/3d", "doc"],
+      extras:[["Core Concepts: Three Planes: Predicting and Solving (answers included)", D("1SiFMQpGvH-9p3jj-Tq5-57kifRzosfF0"), "skills"],
+              ["Desmos 3D", "https://www.desmos.com/3d", "doc"],
               ["Intersections of Three Planes, Part 1: The Arrangements (10 min)", "https://www.youtube.com/watch?v=duFRYId7kNU", "vid"],
               ["Intersections of Three Planes, Part 2: Finding the Point (7 min)", "https://www.youtube.com/watch?v=zga9_x-rh3E", "vid"],
               ["Ms. Havrot: Intersection of Three Planes (9.4 Part 1, 28 min)", "https://www.youtube.com/watch?v=JYzcpuabn2U", "vid"]]},
     {d:80, iso:"2027-06-04", topic:"Interpreting Three-Plane Systems", num:"7.12",
       note:D("1D756MyaPF1_8C4w-Wjcp0R3wp3G2eCte"),
       ans:"", /* key: D("18QVOki6Eqa8QSf8Ld_yWSMjAoZumN7vs") */
-      extras:[["Three Planes Forming a Triangular Prism (2 min)", "https://www.youtube.com/watch?v=AQ4JUdeS4ew", "vid"],
+      extras:[["Core Concepts: Interpreting Three-Plane Systems (answers included)", D("15hh3eInAzNoznXKXzu13WCAERUtYmrQ1"), "skills"],
+              ["Three Planes Forming a Triangular Prism (2 min)", "https://www.youtube.com/watch?v=AQ4JUdeS4ew", "vid"],
               ["Three Planes Meeting in a Line (4 min)", "https://www.youtube.com/watch?v=V9Lo9M7gwCg", "vid"],
               ["JensenMath: Intersection of Three Planes (full lesson part 2, 28 min)", "https://www.youtube.com/watch?v=11vlYZh6G8E", "vid"]]},
     {d:81, iso:"2027-06-07", topic:"Distance: Point to Line", num:"7.13",
       /* 2026 textbook HW: p. 540 #1b, 4a · Extra: p. 540 #3a */
       note:D("12MjR12kt3052d46u42Sv6QE-rgr_ha1s"),
       ans:"", /* key: D("1qFjh8FDSBFUbDVMq3gamZXJwsqybfZ7q") */
-      extras:[["Mario's Math: Distance from a Point to a Line, Formula (3 min)", "https://www.youtube.com/watch?v=h13wI_gi4GA", "vid"],
+      extras:[["Core Concepts: Distance from a Point to a Line (answers included)", D("1pmG9dH4B5OUW3bzws6lS0VLBs1QCyuzy"), "skills"],
+              ["Mario's Math: Distance from a Point to a Line, Formula (3 min)", "https://www.youtube.com/watch?v=h13wI_gi4GA", "vid"],
               ["Shortest Distance from a Point to a Line, Perpendicular Method (4 min)", "https://www.youtube.com/watch?v=dKWZG6UQHAw", "vid"],
               ["Ms. Havrot: Distance from a Point to a Line in R2 and R3 (9.5, 21 min)", "https://www.youtube.com/watch?v=0xlWhT6zlp8", "vid"]]},
     {d:82, iso:"2027-06-08", topic:"Distance: Point to Plane + Skew Lines", num:"7.14",
       /* 2026 textbook HW: §9.6 p. 549 #1, 2ae, 3, 5, 7, 8 */
       note:D("1Yr_0zVlRrgYVDlz88ONT9vQ-akWDZMxo"),
       ans:"", /* key: D("1JoqYX3s0-YwqgYQFtfB3r5Bowbt02yPS") */
-      extras:[["Distance from a Point to a Plane (5 min)", "https://www.youtube.com/watch?v=3JXpqOwvHFY", "vid"],
+      extras:[["Core Concepts: Distance from a Point to a Plane (answers included)", D("1dpAmXa8CTfXOhqiXD6E9Qu9Lpc9uPIkK"), "skills"],
+              ["Core Concepts: Distance Between Skew Lines (answers included)", D("13KbZWZempR6hRq_EVOsRsZeC57X5uWkU"), "skills"],
+              ["Distance from a Point to a Plane (5 min)", "https://www.youtube.com/watch?v=3JXpqOwvHFY", "vid"],
               ["Distance Between Two Parallel Planes (5 min)", "https://www.youtube.com/watch?v=CEO1SHYMnAs", "vid"],
               ["Shortest Distance Between Two Skew Lines (7 min)", "https://www.youtube.com/watch?v=ISEPPTEGtSo", "vid"]]},
     {d:83, iso:"2027-06-09", flag:"review", topic:"U7 Part 2 Review", noteLabel:"U7 Part 2 Review",
       /* 2026 textbook HW: p. 552 #1–4, 7, 9a, 12a, 15, 18, 22 */
       note:D("1E57-ZZjMLi-NH6bGR35ukSxU6EI1WAbs"),
       ans:"", /* key: D("102QPotVQz6-ejOCxoZHymY9t8fPZCiNl") */
-      extras:[]},
+      extras:[["Unit 7 Part 2 Summary", D("1zgkYc2q69QHOdUrpdXTwUc-pYTXbD6Qu"), "summary"],
+              ["Core Concepts Review", D("1indemqSfSybEBiTvWy9B6Bn6tfQ0ODLb"), "skills"],
+              ["Solutions", D("1VXQkph4xC8M4Mgw4DETMtZeR82Ppb9ne"), "ans"]]},
     {d:84, iso:"2027-06-10", flag:"test", covers:"Unit 7 Part 2 (7.7–7.14)", topic:"",
       extras:[]},
   ]},
