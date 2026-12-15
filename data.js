@@ -463,27 +463,34 @@ const COURSE = {
       /* 2026 textbook HW: §7.1/7.2 p. 362 #1, 3, 5, 6, 11 · p. 369 #1, 2, 4, 6, 10, 13 */
       note:D("19z368z4L5DzzLgYLDNkQe6nN5M_ED4_B"),
       ans:"", /* key: D("1BB3H5ZNuX2Kkyq3nhWjqS71XbNtnXK_o") */
-      extras:[["Vectors in Equilibrium: tension in two cords (6 min)", "https://www.youtube.com/watch?v=j0JMEd9UTGw", "vid"],
+      extras:[["Unit 6 Prerequisite Skills", D("1b5cZyu9exDaH42ZyBXccgqw5PSaxOpd8"), "skills"],
+              ["Core Concepts: Forces in Equilibrium (answers included)", D("1vFkzrDHblHeYpuTsWzHOIfnIYosy-X67"), "skills"],
+              ["Core Concepts: Heading and Track (answers included)", D("1i2B--mbttIQUFRvkA2ntilfmeQoWzHjo"), "skills"],
+              ["Vectors in Equilibrium: tension in two cords (6 min)", "https://www.youtube.com/watch?v=j0JMEd9UTGw", "vid"],
               ["Ms. Havrot: Take me to the River (7.2, 13 min)", "https://www.youtube.com/watch?v=trONC30i7mo", "vid"],
               ["Ms. Havrot: Rope Tension and Velocity (7.1/7.2, 21 min)", "https://www.youtube.com/watch?v=JjAv9X-x2NA", "vid"]]},
     {d:57, iso:"2027-05-03", topic:"Dot Product (geometric)", num:"6.2",
       /* 2026 textbook HW: §7.3 p. 377 #3, 5, 7c, 12a, 16 */
       note:D("16a9olqafo-mO-3WzPXljT8y3Blqk59gV"),
       ans:"", /* key: D("1YF-bUS_A7cCrbLy6tbUHQGNNDKtmFMGh") */
-      extras:[["Mr. Cioffi: Dot Product of Geometric Vectors (7.3, 9 min)", "https://www.youtube.com/watch?v=R1j8Dbk8wYM", "vid"],
+      extras:[["Core Concepts: The Dot Product from Lengths and an Angle (answers included)", D("1r2bHTt3J6V435uy418JsiE8EZZmffBnd"), "skills"],
+              ["Mr. Cioffi: Dot Product of Geometric Vectors (7.3, 9 min)", "https://www.youtube.com/watch?v=R1j8Dbk8wYM", "vid"],
               ["MCV4U: Dot Product of Geometric Vectors (19 min)", "https://www.youtube.com/watch?v=Sxs8dtqwfkQ", "vid"],
               ["Dot Products & Duality", "https://www.youtube.com/watch?v=LyGKycYT2v0", "vid"]]},
     {d:58, iso:"2027-05-04", topic:"Dot Product (algebraic)", num:"6.3",
       /* 2026 textbook HW: §7.4 p. 385 #1, 6d, 7a, 14, 19 */
       note:D("1AQtVpTuUfkwxJ00GJcdYXPIOrLqgns2V"),
       ans:"", /* key: D("1eMMSGMFeBkzZDw5PYKCSNTKLup3jaMy7") */
-      extras:[["Professor Dave: The Vector Dot Product (7 min)", "https://www.youtube.com/watch?v=0iNrGpwZwog", "vid"],
+      extras:[["Core Concepts: The Dot Product in Cartesian Form (answers included)", D("1rY8uO6E6KypGhwop2JJ_nOJJsdqeUMYe"), "skills"],
+              ["Professor Dave: The Vector Dot Product (7 min)", "https://www.youtube.com/watch?v=0iNrGpwZwog", "vid"],
               ["Mr. Cioffi: Dot Product of Algebraic Vectors (7.4, 15 min)", "https://www.youtube.com/watch?v=fJf771Mnqhg", "vid"]]},
     {d:59, iso:"2027-05-05", topic:"Projections", num:"6.4",
       /* 2026 textbook HW: §7.5 p. 398 #1, 8a, 11, 14 · Extra: p. 398 #3, 7b, 10, 15a */
       note:D("14HcYUAHornTITrCqq3EQYQ1_yUoH1FFq"),
       ans:"", /* key: D("1FCJC6CUkd77DetdqhWUMUaO0-bwlDRTO") */
-      extras:[["PatrickJMT: Scalar and Vector Projections (3 min)", "https://www.youtube.com/watch?v=FvcHKhdaAyw", "vid"],
+      extras:[["Core Concepts: Scalar Projection (answers included)", D("1nksRMy2mAcuAOfF8_AaREj1Ij4FKh68X"), "skills"],
+              ["Core Concepts: Vector Projection (answers included)", D("1rllX7KybR9TkGdFkSh57V9gtaN4Wfm6x"), "skills"],
+              ["PatrickJMT: Scalar and Vector Projections (3 min)", "https://www.youtube.com/watch?v=FvcHKhdaAyw", "vid"],
               ["Krista King: Scalar and Vector Projections (8 min)", "https://www.youtube.com/watch?v=gXn2wmZkpLI", "vid"],
               ["Ms. Havrot: Scalar and Vector Projections (7.5, 20 min)", "https://www.youtube.com/watch?v=HD8ErvT5tnU", "vid"]]},
     {d:60, iso:"2027-05-06", flag:"pquiz", covers:"6.1–6.4", topic:"", noteLabel:"U6 Practice Quiz",
@@ -494,7 +501,8 @@ const COURSE = {
       /* 2026 textbook HW: §7.6 p. 407 #1, 4c, 5, 13 · Extra: p. 407 #4f, 7, 9ac */
       note:D("1_e1c9W0ahrkwEFPqn0sf2VeY5Aqy4qc5"),
       ans:"", /* key: D("1MLcTku_ILwU0PLSZ6VTxcJ7ShglkXehI") */
-      extras:[["Cross Product Interactive", "http://mechanicsmap.psu.edu/websites/A1_vector_math/A1-4_crossproduct/crossproduct.html", "doc"],
+      extras:[["Core Concepts: The Cross Product (answers included)", D("1M4Ngi7-kuQLl5ruVtgdSkIUIddOlO9ed"), "skills"],
+              ["Cross Product Interactive", "http://mechanicsmap.psu.edu/websites/A1_vector_math/A1-4_crossproduct/crossproduct.html", "doc"],
               ["Right-hand rule for vector cross product (2 min)", "https://www.youtube.com/watch?v=zGyfiOqiR4s", "vid"],
               ["Ms. Havrot: The Easiest Way to Find the Cross Product (7.6, 11 min)", "https://www.youtube.com/watch?v=0XnLFYwinOs", "vid"],
               ["JensenMath: Cross Product (full lesson, 28 min)", "https://www.youtube.com/watch?v=zBe0hz40eT4", "vid"],
@@ -503,18 +511,23 @@ const COURSE = {
       /* 2026 textbook HW: §7.7 p. 414 #1, 2, 5a, 8 */
       note:D("1AYhWOhsMQ0HHa5IRlbp2qbi7mZduYFke"),
       ans:"", /* key: D("1RwafR4vpibykWyNlZpIWZV3Rvpbc4gBs") */
-      extras:[["Find the Work Done by a Force (3 min)", "https://www.youtube.com/watch?v=_AQdyn_GPZM", "vid"],
+      extras:[["Core Concepts: Work and Torque (answers included)", D("1DE4ria3bYGbGEUb8xkA4uZKLnrPsAdAR"), "skills"],
+              ["Core Concepts: Area and Volume (answers included)", D("1zEiFDvHtBYqmFQyk2iyJT2YtlCedravs"), "skills"],
+              ["Find the Work Done by a Force (3 min)", "https://www.youtube.com/watch?v=_AQdyn_GPZM", "vid"],
               ["Area of a Triangle from Three Points (Cross Product) (6 min)", "https://www.youtube.com/watch?v=hQMbD2JT-qA", "vid"],
               ["JensenMath: Applications of Dot & Cross Product (full lesson, 38 min)", "https://www.youtube.com/watch?v=pgJKeJhx2Zw", "vid"]]},
     {d:63, iso:"2027-05-11", flag:"review", topic:"Unit 6 Review", noteLabel:"Unit 6 Review",
       /* 2026 textbook HW: p. 418 #1, 2ad, 5, 7, 9, 13, 16a, 22, 29, 32 */
       note:D("1IamqqHaftma37qxTL66lA-tnmXdNfl8z"),
       ans:"", /* key: D("13iehZzRYv3Km-tWBM41pVwbNX-uoFNDa") */
-      extras:[["Play Vectors Connections", "https://mathbrown.com/Vectors-Connections/", "doc"]]},
+      extras:[["Unit 6 Summary", D("1BqDNaa5z1ql3u8YyRpiu1An7C4IaUSkm"), "summary"],
+              ["Core Concepts Review", D("1mN_Ypz5Ttwq25qyoML05ZMLp9whLrFMn"), "skills"],
+              ["Solutions", D("1OELobhdywEz7zD98SN8MrJ_9tUW_18ie"), "ans"],
+              ["Play Vectors Connections", "https://mathbrown.com/Vectors-Connections/", "doc"]]},
     {d:64, iso:"2027-05-12", flag:"review", topic:"Consolidation: which product, what output?", noteLabel:"Which Product?",
       note:D("153dDLMdkK5t3ya2cEAuPgsoIA08Prqwd"),
       ans:"", /* key: D("1CCCcOuxyC6Sq49c1eY-TSBeLgK3oQbzF") */
-      extras:[]},
+      extras:[["Core Concepts: Choosing the Product (answers included)", D("1u9X0oS63Ga3ZCeXkwIlQuqXUeg0NVj4D"), "skills"]]},
     {d:65, iso:"2027-05-13", flag:"test", covers:"Unit 6", topic:"",
       extras:[]},
   ]},
